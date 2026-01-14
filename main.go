@@ -37,6 +37,10 @@ func main(){
 			words[i-1] = utilities.Capitalize(words[i-1])
 
 		}
+		if word == "(hex)" {
+			words[i-1] = utilities.HextoDecimal(words[i-1])
+
+		}
 
 		}
 		
