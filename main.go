@@ -3,7 +3,8 @@ package main
 import (
 	"fmt" 
 	"os"
-	//"piscine/utilities"
+	//"strings"
+	"piscine/utilities"
 	)
 
 func main(){
@@ -23,8 +24,24 @@ func main(){
 		return
 	}
 	text := string(data)
-
-	//result:= utilities.ToLower("Hey CLAe")
+		//result:= utilities.ToLower("Hey CLAe")
 	//fmt.Println(result)
-	fmt.Println(text)
+	words:=utilities.SplitWhiteSpaces(text)
+	//fmt.Println(words)
+
+	for i, word := range words{
+		if word == "(low)" {
+			words[i-1] = utilities.ToLower(words[i-1])
+		}
+		if word == "(cap)" {
+			words[i-1] = utilities.Capitalize(words[i-1])
+
+		}
+
+		}
+		
+	fmt.Println(words)
+	
+	//split data
+
 }
