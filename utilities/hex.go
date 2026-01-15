@@ -1,19 +1,21 @@
 package utilities
 
-func HextoDecimal(hex string) int{
-	result := 0
+// import (
+// 	"strconv"
+// 	"fmt"
+// )
 
-	for i := 0; i < len(hex); i++ {
-		result *= 16
-		x := hex[i]
-
-		if x >= '0' && x <= '9' {
-			result += int(x - '0')
-		} else if x >= 'A' && x <= 'F' {
-			result += int(x-'A') + 10
-		} else if x >= 'a' && x <= 'f' {
-			result += int(x-'a') + 10
-		}
-	}
-	return result
-}
+// func HextoDecimal(hexstring []string) []string{
+// 	for i, word := range hexstring{
+// 		if word == "(hex)"{
+// 			hexstring[i-1], err := strconv.ParseInt(hexstring[i-1], 16,64)
+// 			if err != nil{
+// 				fmt.Println("Error during conversion")
+// 			    return
+// 		}
+// 		hexstring = append(hexstring[:i], hexstring[i+1:]...)
+// 		}
+// 	}
+	
+// 	return hexstring
+// }
