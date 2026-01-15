@@ -26,7 +26,7 @@ func main(){
 	text := string(data)
 		//split data
 	words:=strings.Fields(text)
-	fmt.Println(words)
+	//fmt.Println(words)
 	//process the data
 
 	words =utilities.Capitalize(words)
@@ -37,10 +37,15 @@ func main(){
 	words =utilities.BinaryToDec(words)
 	words = utilities.HandleArticleA(words)
 	words = utilities.FixPunc(words)
+	words = utilities.FixQuotes(words)
+	words2 := strings.Join(words, " ")
+
+	os.WriteFile(os.Args[2], []byte(words2), 0644)
+
 
 
 
 		
-	fmt.Println(words)
+	//fmt.Println(words)
 	
 	}
