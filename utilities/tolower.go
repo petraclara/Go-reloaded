@@ -1,12 +1,13 @@
 package utilities
 
-func ToLower(s string) string {
-    var result string
-    for _, char := range s {
-        if char >= 'A' && char <= 'Z' {
-            char += 32
+import "strings"
+
+func ToLower(s []string) []string {
+    for i, word := range s {
+        if word == "(low)" {
+            s[i-1] = strings.ToLower(s[i-1])
+            s = append(s[:i],s[i+1:]...)
         }
-        result += string(char)
     }
-    return result
+    return s
 }

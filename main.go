@@ -3,7 +3,7 @@ package main
 import (
 	"fmt" 
 	"os"
-	//"strings"
+	"strings"
 	"piscine/utilities"
 	)
 
@@ -24,28 +24,19 @@ func main(){
 		return
 	}
 	text := string(data)
-		//result:= utilities.ToLower("Hey CLAe")
-	//fmt.Println(result)
-	words:=utilities.SplitWhiteSpaces(text)
-	//fmt.Println(words)
+		//split data
+	words:=strings.Fields(text)
+	fmt.Println(words)
+	//process the data
 
-	for i, word := range words{
-		if word == "(low)" {
-			words[i-1] = utilities.ToLower(words[i-1])
-		}
-		if word == "(cap)" {
-			words[i-1] = utilities.Capitalize(words[i-1])
+	words =utilities.Capitalize(words)
+	words =utilities.ToLower(words)
+	words =utilities.ToUpper(words)
+	words =utilities.CaseNum(words)
 
-		}
-		if word == "(hex)" {
-			words[i-1] = utilities.HextoDecimal(words[i-1])
 
-		}
 
-		}
 		
 	fmt.Println(words)
 	
-	//split data
-
-}
+	}

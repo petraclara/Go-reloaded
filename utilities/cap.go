@@ -1,6 +1,6 @@
 package utilities
 
-func Capitalize(text string) string {
+func Cap(text string) string {
 	srune := []rune(text)
 	newword := true
 	for i := 0; i < len(srune); i++ {
@@ -16,4 +16,15 @@ func Capitalize(text string) string {
 		}
 	}
 	return string(srune)
+}
+
+func Capitalize(s []string) []string{
+	for i := len(s)-1;i>0; i--{
+		if s[i] == "(cap)"{
+			s[i-1] =Cap(s[i-1])
+			s = append(s[:i],s[i+1:]...)
+		}
+
+	}
+	return s
 }
