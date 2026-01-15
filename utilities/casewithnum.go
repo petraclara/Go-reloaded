@@ -35,6 +35,5 @@ func CaseNum( s []string) []string{
 		s = append(s[:i],s[i+2:]...)
 	}
 	}
-
 	return s
 }

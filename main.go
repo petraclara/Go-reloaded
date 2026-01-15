@@ -35,6 +35,8 @@ func main(){
 	words =utilities.CaseNum(words)
 	words =utilities.HextoDecimal(words)
 	words =utilities.BinaryToDec(words)
+	words = utilities.HandleArticleA(words)
+	words = utilities.FixPunc(words)
 
 
 
