@@ -33,6 +33,8 @@ func main(){
 	words =utilities.ToLower(words)
 	words =utilities.ToUpper(words)
 	words =utilities.CaseNum(words)
+	words =utilities.HextoDecimal(words)
+	words =utilities.BinaryToDec(words)
 
 
 
