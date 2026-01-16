@@ -56,7 +56,7 @@ func TestFixPuncSentence(t *testing.T) {
 	)
 
 	want := strings.Fields(
-		"Don not be sad,because sad backwards is das. And das not good",
+		"Don not be sad, because sad backwards is das. And das not good",
 	)
 
 	got := FixPunc(input)
